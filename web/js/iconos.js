@@ -51,11 +51,9 @@
     return '<svg class="ico' + (extra ? " " + extra : "") + '" data-ico="' + nombre + '" viewBox="0 0 24 24" aria-hidden="true" focusable="false">' + cuerpo + "</svg>";
   };
 
-  /** Marca de la app: brote de dos hojas (verde profundo y menta) sobre fondo claro. */
-  I27.LOGO_SVG = '<svg viewBox="0 0 44 44" focusable="false" aria-hidden="true">' +
-    '<path d="M22 37c0-9 .4-15 1.2-21" fill="none" stroke="#0C4A38" stroke-width="2.8" stroke-linecap="round"/>' +
-    '<path d="M22.4 20.6C22.4 12.3 16 5.8 7.6 5.8c0 8.3 6.4 14.8 14.8 14.8z" fill="#1E7A5A"/>' +
-    '<path d="M23.8 20c0-7.6 6.1-13.7 13.7-13.7 0 7.6-6.1 13.7-13.7 13.7z" fill="#7FC6A4"/>' +
+  /** Marca de la app: cartilla de requisitos con dos marcas cumplidas, una pendiente y un brote. */
+  I27.LOGO_SVG = '<svg viewBox="40 40 432 432" focusable="false" aria-hidden="true">' +
+    '<g transform="rotate(-6 256 300)"><rect x="132" y="170" width="248" height="268" rx="36" fill="#0C4A38"/><circle cx="190" cy="248" r="22" fill="#7FC6A4"/><path d="M179 248l8 9 16-18" fill="none" stroke="#0C4A38" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="228" y="238" width="112" height="20" rx="10" fill="#E6F1E9"/><circle cx="190" cy="314" r="22" fill="#7FC6A4"/><path d="M179 314l8 9 16-18" fill="none" stroke="#0C4A38" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><rect x="228" y="304" width="112" height="20" rx="10" fill="#E6F1E9"/><circle cx="190" cy="380" r="19" fill="none" stroke="#F2C14E" stroke-width="7"/><rect x="228" y="370" width="84" height="20" rx="10" fill="#E6F1E9"/></g><path d="M250 178c-2-34 2-62 10-88" fill="none" stroke="#167A58" stroke-width="13" stroke-linecap="round"/><path d="M254 122c-6-40-36-66-80-66 4 42 36 70 80 66z" fill="#1E7A5A"/><path d="M262 110c10-36 40-56 78-52-8 36-38 58-78 52z" fill="#7FC6A4"/>' +
     '</svg>';
 
   I27.logoHTML = function (clase) {
